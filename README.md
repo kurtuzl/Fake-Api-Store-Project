@@ -14,7 +14,11 @@ An online store website that loads its products live from the Fake Store API.
 
 ## About
 
-Fake API Store is a simple store website built with plain HTML, CSS, and JavaScript. Instead of typing the products by hand, the site gets them from the [Fake Store API](https://fakestoreapi.com) using the Fetch API. This project was made to practice working with a real web API and showing its data on a page.
+Fake API Store is one of my early web projects. I made it to learn how a website can get real data from an API instead of typing everything by hand.
+
+The products on the site come from the [Fake Store API](https://fakestoreapi.com). When you open the Products page, the site uses JavaScript's Fetch API to load the list and show each product with its image, name, and price. When you click a product, it loads that product's full details from the API.
+
+It is a small project built with plain HTML, CSS, and JavaScript, without any framework. Even so, it taught me the basics of working with an API: sending a request, reading the response, and showing the data on a page.
 
 ## Features
 
